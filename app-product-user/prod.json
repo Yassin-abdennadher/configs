@@ -1,0 +1,12 @@
+{
+  "db": {
+    "host": "DBprod",
+    "port": 2222,
+    "username": "admin",
+    "password": "secret",
+    "database": "userdb"
+  },
+  "jwt": {
+    "secret": "super-secret-jwt-key"
+  }
+}
